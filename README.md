@@ -1,0 +1,2 @@
+# SuperKSU-next
+root adrod
